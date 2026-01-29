@@ -1,0 +1,15 @@
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\bin\Debug\net9.0\GameStore.Infrastructure.deps.json
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\bin\Debug\net9.0\GameStore.Infrastructure.dll
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\bin\Debug\net9.0\GameStore.Infrastructure.pdb
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\bin\Debug\net9.0\GameStore.Domain.dll
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\bin\Debug\net9.0\GameStore.Domain.pdb
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\obj\Debug\net9.0\GameStore.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\obj\Debug\net9.0\GameStore.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\obj\Debug\net9.0\GameStore.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\obj\Debug\net9.0\GameStore.Infrastructure.AssemblyInfo.cs
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\obj\Debug\net9.0\GameStore.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\obj\Debug\net9.0\GameStor.B033DC11.Up2Date
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\obj\Debug\net9.0\GameStore.Infrastructure.dll
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\obj\Debug\net9.0\refint\GameStore.Infrastructure.dll
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\obj\Debug\net9.0\GameStore.Infrastructure.pdb
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Infrastructure\obj\Debug\net9.0\ref\GameStore.Infrastructure.dll

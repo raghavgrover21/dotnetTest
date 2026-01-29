@@ -1,0 +1,11 @@
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Domain\bin\Debug\net9.0\GameStore.Domain.deps.json
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Domain\bin\Debug\net9.0\GameStore.Domain.dll
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Domain\bin\Debug\net9.0\GameStore.Domain.pdb
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Domain\obj\Debug\net9.0\GameStore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Domain\obj\Debug\net9.0\GameStore.Domain.AssemblyInfoInputs.cache
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Domain\obj\Debug\net9.0\GameStore.Domain.AssemblyInfo.cs
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Domain\obj\Debug\net9.0\GameStore.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Domain\obj\Debug\net9.0\GameStore.Domain.dll
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Domain\obj\Debug\net9.0\refint\GameStore.Domain.dll
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Domain\obj\Debug\net9.0\GameStore.Domain.pdb
+C:\Users\ragha\OneDrive\Desktop\dotnet\GameStore.Domain\obj\Debug\net9.0\ref\GameStore.Domain.dll
