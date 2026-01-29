@@ -10,13 +10,14 @@ using Microsoft.EntityFrameworkCore;
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddAntiforgery();
 
+// Connection strings from configuration
+var readConnectionString = builder.Configuration.GetConnectionString("ReadConnection")
+    ?? throw new InvalidOperationException("Connection string 'ReadConnection' not found.");
+var writeConnectionString = builder.Configuration.GetConnectionString("WriteConnection")
+    ?? throw new InvalidOperationException("Connection string 'WriteConnection' not found.");
 
-// Connection string
-var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
-    ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
-
-//Dependency Injection
-builder.Services.AddDbContext<GameStoreDbContext>(opts => opts.UseNpgsql(connectionString));
+//Dependency Injection - Use Write connection (includes both read and write)
+builder.Services.AddDbContext<GameStoreDbContext>(opts => opts.UseNpgsql(writeConnectionString));
 builder.Services.AddScoped<IGameRepository, GameRepository>();
 builder.Services.AddScoped<CsvParserService>();
 builder.Services.AddScoped<GameService>();
